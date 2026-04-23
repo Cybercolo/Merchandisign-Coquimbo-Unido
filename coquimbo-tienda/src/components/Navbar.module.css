@@ -1,0 +1,158 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 900;
+  background: rgba(255, 215, 0, 0.95);
+  backdrop-filter: blur(10px);
+  border-bottom: 3px solid var(--color-black);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+}
+
+.nav {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0.65rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  text-decoration: none;
+  color: var(--color-black);
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  letter-spacing: 0.06em;
+  transition: opacity 0.2s ease;
+}
+
+.brand:hover {
+  opacity: 0.85;
+}
+
+.logo {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  border-radius: 8px;
+  border: 2px solid var(--color-black);
+}
+
+.brandText {
+  line-height: 1;
+}
+
+.burger {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  background: var(--color-black);
+  border: 2px solid var(--color-black);
+  border-radius: 8px;
+}
+
+.bar {
+  display: block;
+  width: 22px;
+  height: 3px;
+  margin: 0 auto;
+  background: var(--color-gold);
+  border-radius: 2px;
+  transition: transform 0.25s ease, opacity 0.2s ease;
+}
+
+.barOpen1 {
+  transform: translateY(9px) rotate(45deg);
+}
+
+.barOpen2 {
+  opacity: 0;
+}
+
+.barOpen3 {
+  transform: translateY(-9px) rotate(-45deg);
+}
+
+.links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 100%;
+  background: var(--color-black);
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s ease;
+}
+
+.linksOpen {
+  max-height: 320px;
+  border-bottom: 3px solid var(--color-gold);
+}
+
+.links li {
+  border-top: 1px solid rgba(255, 215, 0, 0.2);
+}
+
+.link {
+  display: block;
+  padding: 1rem 1.25rem;
+  color: var(--color-gold);
+  text-decoration: none;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-size: 0.9rem;
+  transition:
+    background 0.2s ease,
+    color 0.2s ease;
+}
+
+.link:hover {
+  background: var(--color-gold);
+  color: var(--color-black);
+}
+
+@media (min-width: 768px) {
+  .burger {
+    display: none;
+  }
+
+  .links {
+    position: static;
+    flex-direction: row;
+    gap: 0.25rem;
+    max-height: none !important;
+    overflow: visible;
+    background: transparent;
+    border: none;
+  }
+
+  .links li {
+    border: none;
+  }
+
+  .link {
+    padding: 0.5rem 0.85rem;
+    color: var(--color-black);
+    border-radius: 8px;
+  }
+
+  .link:hover {
+    background: var(--color-black);
+    color: var(--color-gold);
+  }
+}

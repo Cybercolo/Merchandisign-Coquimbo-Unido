@@ -1,0 +1,12 @@
+{
+  "name": "igna-helo",
+  "private": true,
+  "description": "La app React (Vite) está en la carpeta coquimbo-tienda/. Usa los scripts de aquí si trabajas desde la raíz del proyecto.",
+  "scripts": {
+    "postinstall": "npm install --prefix coquimbo-tienda",
+    "dev": "npm run dev --prefix coquimbo-tienda",
+    "build": "npm run build --prefix coquimbo-tienda",
+    "preview": "npm run preview --prefix coquimbo-tienda",
+    "lint": "npm run lint --prefix coquimbo-tienda"
+  }
+}
